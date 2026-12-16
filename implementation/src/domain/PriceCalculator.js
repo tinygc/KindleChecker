@@ -59,8 +59,8 @@ export function calculate(raw) {
     // ポイント分を差し引いた実質負担額
     effectivePrice = Math.max(0, Math.round(afterCoupon - pointAmount));
 
-    // 実質割引率: 定価があれば定価比、なければ現在価格比で計算
-    const basePrice = (listPrice !== null && listPrice > 0) ? listPrice : currentPrice;
+    // 実質割引率: 定価が現在価格より高ければ定価比、そうでなければ現在価格比で計算
+    const basePrice = (listPrice !== null && listPrice > currentPrice) ? listPrice : currentPrice;
     if (basePrice > 0) {
       effectiveDiscountRate = Math.round((1 - effectivePrice / basePrice) * 1000) / 10;
     }

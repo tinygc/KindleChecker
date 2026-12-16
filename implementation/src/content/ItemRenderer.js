@@ -23,6 +23,8 @@ const BADGE_STYLES = `
     font-weight: bold;
     line-height: 1.6;
     white-space: nowrap;
+    max-width: 100%;
+    box-sizing: border-box;
   }
   .kc-point {
     background-color: #f0a500;
@@ -64,6 +66,8 @@ const BADGE_STYLES = `
   .kc-value-block {
     display: block;
     width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
     font-size: 14px;
     padding: 5px 14px;
     white-space: normal;
@@ -93,7 +97,10 @@ function findInsertAnchor(itemElement) {
     '.g-title',
     '[id*="itemName"]',
     '.a-link-normal span',
-    'a[class*="title"]'
+    'a[class*="title"]',
+    'h2',
+    'a[href*="/dp/"]',
+    'a[href*="/gp/aw/d/"]'
   ];
 
   for (const selector of titleSelectors) {
