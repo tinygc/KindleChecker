@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_toggle_desktop_mode"
+        android:title="@string/menu_switch_to_desktop" />
+    <item
+        android:id="@+id/action_set_home"
+        android:title="@string/menu_set_home" />
+    <item
+        android:id="@+id/action_reset_home"
+        android:title="@string/menu_reset_home" />
+    <item
+        android:id="@+id/action_sign_in"
+        android:title="@string/menu_sign_in" />
+</menu>

@@ -7,3 +7,12 @@ debug/
 # OS
 .DS_Store
 Thumbs.db
+
+# Android build & local config
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.jks

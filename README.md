@@ -39,6 +39,24 @@ Chrome拡張機能はChrome Web Storeに非公開のため、開発者モード�
 4. 「**パッケージ化されていない拡張機能を読み込む**」をクリック
 5. ダウンロード・解凍したフォルダを選択
 
+## Androidアプリ版
+
+`android/` 配下に WebView ベースの Android アプリ版を同梱しています。ビルド時に `implementation/src/` のスクリプトを自動バンドルするため、割引計算やクーポン・ポイント判定ロジックは Chrome 拡張機能版と共通です。
+
+### 主な機能
+- Amazon.co.jp の欲しいものリストを開くと自動でKindle本をスキャンして実質割引バッジを表示
+- モバイル版表示 / PC版表示の切り替え、現在のページをホームURLとして保存
+- Amazonアプリやブラウザからの「共有」・欲しいものリストURLの直接開く（ディープリンク）に対応
+
+### ビルド方法
+
+```bash
+cd android
+./gradlew assembleDebug
+```
+
+生成される APK: `android/app/build/outputs/apk/debug/app-debug.apk`
+
 ## 使い方
 
 1. Amazonにログインした状態で欲しいものリストを開く

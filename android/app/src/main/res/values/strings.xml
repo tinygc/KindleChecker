@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kindle Checker</string>
+    <string name="cd_back">戻る</string>
+    <string name="cd_home">ホーム</string>
+    <string name="cd_reload">再読み込み</string>
+    <string name="cd_menu">メニュー</string>
+    <string name="hint_url">AmazonのURLを入力</string>
+    <string name="action_scan">確認</string>
+
+    <string name="menu_switch_to_desktop">PC版表示に切替</string>
+    <string name="menu_switch_to_mobile">モバイル版表示に切替</string>
+    <string name="menu_set_home">現在のページをホームに設定</string>
+    <string name="menu_reset_home">ホームを初期値に戻す</string>
+    <string name="menu_sign_in">Amazonログイン画面を開く</string>
+
+    <string name="status_scanning">チェック中… (%1$d/%2$d件)</string>
+    <string name="status_complete">チェック完了 (%1$d/%2$d件取得)</string>
+    <string name="status_empty">このページにKindle本が見つかりませんでした</string>
+    <string name="status_error">スキャン中にエラーが発生しました</string>
+
+    <string name="toast_open_wishlist_first">Amazon欲しいものリストを開いた状態で実行してください</string>
+    <string name="toast_desktop_mode">PC版表示に切り替えました</string>
+    <string name="toast_mobile_mode">モバイル版表示に切り替えました</string>
+    <string name="toast_home_saved">現在のページをホームに設定しました</string>
+    <string name="toast_home_invalid">Amazonのページのみホームに設定できます</string>
+    <string name="toast_home_reset">ホームURLを初期値に戻しました</string>
+    <string name="toast_invalid_url">正しいURLを入力してください</string>
+    <string name="toast_amazon_only">Amazon.co.jpのURLのみアプリ内で開けます</string>
+    <string name="toast_cannot_open_link">外部リンクを開けるアプリが見つかりません</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kc_toolbar_bg">#131921</color>
+    <color name="kc_toolbar_secondary">#232F3E</color>
+    <color name="kc_accent">#FF9900</color>
+    <color name="kc_accent_dark">#E68A00</color>
+    <color name="kc_white">#FFFFFF</color>
+    <color name="kc_text_primary">#111827</color>
+    <color name="kc_text_hint">#6B7280</color>
+    <color name="kc_status_bg">#FEF3C7</color>
+    <color name="kc_status_text">#92400E</color>
+    <color name="kc_divider">#D1D5DB</color>
+</resources>
